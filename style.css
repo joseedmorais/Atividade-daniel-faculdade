@@ -1,20 +1,18 @@
-/* ===== CORES E FONTE ===== */
 :root {
-    --cafe-escuro: #2f1b12;
-    --cafe: #c67c4e;
-    --creme: #f5efe6;
+    --preto: #1b1b1f;
+    --vermelho: #c8323c;
+    --arroz: #f8f4ef;
     --branco: #ffffff;
 }
 
 body {
     font-family: "Poppins", sans-serif;
-    background-color: var(--creme);
-    color: var(--cafe-escuro);
+    background-color: var(--arroz);
+    color: var(--preto);
 }
 
-/* ===== NAVBAR ===== */
 .navbar {
-    background-color: var(--cafe-escuro);
+    background-color: var(--preto);
 }
 
 .navbar-brand {
@@ -23,7 +21,7 @@ body {
 }
 
 .navbar-brand i {
-    color: var(--cafe);
+    color: var(--vermelho);
 }
 
 .btn-carrinho {
@@ -36,21 +34,20 @@ body {
     position: absolute;
     top: 0;
     right: 0;
-    background-color: var(--cafe);
+    background-color: var(--vermelho);
     font-size: 0.7rem;
     border-radius: 50%;
 }
 
-/* ===== BANNER ===== */
 .banner {
     padding: 90px 0;
     color: var(--branco);
-    background: linear-gradient(rgba(47, 27, 18, 0.75), rgba(47, 27, 18, 0.75)),
-        url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600&q=80") center / cover;
+    background: linear-gradient(rgba(27, 27, 31, 0.75), rgba(27, 27, 31, 0.75)),
+        url("https://images.pexels.com/photos/858496/pexels-photo-858496.jpeg?auto=compress&cs=tinysrgb&w=1600") center / cover;
 }
 
 .banner .tag {
-    background-color: var(--cafe);
+    background-color: var(--vermelho);
     padding: 4px 14px;
     border-radius: 20px;
     font-size: 0.85rem;
@@ -62,27 +59,25 @@ body {
     margin: 20px 0 10px;
 }
 
-/* ===== BOTÃO PADRÃO ===== */
-.btn-cafe {
-    background-color: var(--cafe);
+.btn-sushi {
+    background-color: var(--vermelho);
     color: var(--branco);
     border-radius: 14px;
     padding: 10px 24px;
     font-weight: 600;
 }
 
-.btn-cafe:hover {
-    background-color: #a8633a;
+.btn-sushi:hover {
+    background-color: #a1252e;
     color: var(--branco);
 }
 
-/* ===== CARDS DO CARDÁPIO ===== */
 .titulo-secao {
     font-weight: 700;
     margin-bottom: 24px;
 }
 
-.card-cafe {
+.card-sushi {
     background-color: var(--branco);
     border: none;
     border-radius: 20px;
@@ -91,18 +86,18 @@ body {
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.card-cafe:hover {
+.card-sushi:hover {
     transform: translateY(-6px);
-    box-shadow: 0 12px 24px rgba(47, 27, 18, 0.15);
+    box-shadow: 0 12px 24px rgba(27, 27, 31, 0.15);
 }
 
-.card-cafe img {
+.card-sushi img {
     height: 180px;
     object-fit: cover;
     border-radius: 16px;
 }
 
-.card-cafe .card-body {
+.card-sushi .card-body {
     padding: 12px 4px 4px;
 }
 
@@ -116,12 +111,11 @@ body {
     height: 36px;
     border: none;
     border-radius: 10px;
-    background-color: var(--cafe);
+    background-color: var(--vermelho);
     color: var(--branco);
     font-size: 1.2rem;
 }
 
-/* ===== MODAL ===== */
 .modal-content {
     border: none;
     border-radius: 24px;
@@ -147,7 +141,6 @@ body {
     border-top: none;
 }
 
-/* ===== QUANTIDADE (modal e carrinho) ===== */
 .quantidade {
     display: flex;
     align-items: center;
@@ -164,13 +157,12 @@ body {
 }
 
 .btn-qtd:hover {
-    background-color: var(--cafe);
+    background-color: var(--vermelho);
     color: var(--branco);
 }
 
-/* ===== CARRINHO ===== */
 .offcanvas {
-    background-color: var(--creme);
+    background-color: var(--arroz);
 }
 
 .item-carrinho {
